@@ -22,7 +22,7 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import brentq
 
-import line_cable_param as lcp
+import scripts.line_cable_param as lcp
 
 # ---------------------------------------------------------------------------
 # Constantes
